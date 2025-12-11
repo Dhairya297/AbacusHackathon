@@ -1,0 +1,9 @@
+pandas
+openai
+python-dotenv
+faiss-cpu
+sentence-transformers
+matplotlib
+fastapi 
+uvicorn
+steamlit
